@@ -10,7 +10,6 @@ const withPWACfg = withPWA({
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
   // i18n, redirects, headers, etc. can live here
 };
 
